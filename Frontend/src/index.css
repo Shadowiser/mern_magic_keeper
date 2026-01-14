@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+}
+@layer utilities {
+  .font-orbitron {
+    font-family: "Orbitron", sans-serif;
+  }
+  .font-cinzel {
+    font-family: "Cinzel", serif;
+  }
+  .font-snowburst {
+    font-family: "Snowburst One", system-ui;
+  }
+}
