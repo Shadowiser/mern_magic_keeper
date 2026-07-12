@@ -41,7 +41,7 @@ export const updateArtefact = async (req, res) => {
     const { id } = req.params;
     const result = await Artefact.findByIdAndUpdate(id, req.body);
     if (!result) {
-      return res.status(400).send({
+      return res.status(400).json({
         message: "Artefact introuvable",
       });
     } else {
@@ -57,7 +57,7 @@ export const deleteArtefact = async (req, res) => {
     const { id } = req.params;
     const result = await Artefact.findByIdAndDelete(id);
     if (!result) {
-      return res.status(400).send({
+      return res.status(400).json({
         message: "Artefact introuvable",
       });
     }
